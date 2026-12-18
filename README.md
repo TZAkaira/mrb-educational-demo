@@ -1,6 +1,6 @@
-# MRB — Mass Report Bot · Educational Simulation (plain web build)
+# MRB — Mass Report Bot · Demo Simulation (plain web build)
 
-A frontend-only educational demo. Every target, job, report and chart is fictional and generated
+A frontend-only demo. Every target, job, report and chart is fictional and generated
 locally in your browser. **No real reports are submitted and no external platform is contacted.**
 
 ## Files
@@ -27,10 +27,13 @@ Pages use addresses like `yourdomain.com/#/dashboard`, so refreshing any page al
 Landing · Login · Dashboard · Targets · Report Simulation (5-step wizard + live view) · Results (export report) ·
 Jobs · Activity Logs · Analytics · Settings · Profile · Architecture · Presentation Mode.
 
+## Language
+Use the **العربية / English** button in the bottom corner to switch the whole interface between English and Arabic (right-to-left). The choice is saved in the browser.
+
 Data and settings are saved in your browser (localStorage). Reset them in **Settings → Demo configuration → Reset data**.
 
 ## Editing the source
 The readable source code (React + TypeScript) is in `mrb-educational-demo-source.zip`. After editing, run
 `npm install` then `npm run build:web` and copy `dist-web/index.html` here.
 
-*Mass Report Bot — Educational Simulation · Built for educational demonstration · Simulation Mode • No real reports submitted*
+*Mass Report Bot — Demo Simulation · Built for demonstration · Simulation Mode • No real reports submitted*
