@@ -1,6 +1,6 @@
-# MRB — Mass Report Bot · Demo Simulation (plain web build)
+# MRB — Mass Report Bot · System Simulation (plain web build)
 
-A frontend-only demo. Every target, job, report and chart is fictional and generated
+A frontend-only simulation. Every target, job, report and chart is fictional and generated
 locally in your browser. **No real reports are submitted and no external platform is contacted.**
 
 ## Files
@@ -36,4 +36,4 @@ Data and settings are saved in your browser (localStorage). Reset them in **Sett
 The readable source code (React + TypeScript) is in `mrb-educational-demo-source.zip`. After editing, run
 `npm install` then `npm run build:web` and copy `dist-web/index.html` here.
 
-*Mass Report Bot — Demo Simulation · Built for demonstration · Simulation Mode • No real reports submitted*
+*Mass Report Bot — System Simulation · Built as a simulation system · Simulation Mode • No real reports submitted*
